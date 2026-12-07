@@ -5,6 +5,7 @@ description: Statistical inference and residential housing price prediction usin
 importance: 1
 category: school
 github: https://github.com/syrogerwang/DS6371_Project
+img: assets/img/ames_housing.png
 ---
 
 ## Project Overview
