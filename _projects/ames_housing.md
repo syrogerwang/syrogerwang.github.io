@@ -10,10 +10,7 @@ img: assets/img/ames_housing.png
 
 ## Project Overview
 
-This project investigates residential housing prices in
-Ames, Iowa, using statistical inference and multiple
-linear regression. It was developed as part of the
-MSDS 6371 graduate data science course.
+This project investigates residential housing prices in Ames, Iowa, using statistical inference and multiple linear regression. It was developed as part of the MSDS 6371 graduate data science course.
 
 ## Statistical Inference
 
@@ -34,14 +31,11 @@ MSDS 6371 graduate data science course.
 
 ## Interactive Shiny Application
 
-An interactive dashboard that allows users to explore
-housing price relationships and predict residential
-property values.
+An interactive dashboard that allows users to explore housing price relationships and predict residential property values.
 
 ## Technologies
 
-R, Shiny, Statistical Modeling, Regression Analysis,
-Data Visualization
+R, Shiny, Statistical Modeling, Regression Analysis, Data Visualization
 
 ## Project Resources
 
