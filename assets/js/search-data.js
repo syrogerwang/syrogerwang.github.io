@@ -414,6 +414,11 @@ ninja.data = [{
           description: "with background image",
           section: "Projects",handler: () => {
               window.location.href = "/projects/1_project/";
+            },},{id: "projects-ames-housing-analytics",
+          title: 'Ames Housing Analytics',
+          description: "Statistical inference and residential housing price prediction using R and Shiny.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/ames_housing/";
             },},{id: "teachings-data-science-fundamentals",
           title: 'Data Science Fundamentals',
           description: "This course covers the foundational aspects of data science, including data collection, cleaning, analysis, and visualization. Students will learn practical skills for working with real-world datasets.",
