@@ -1,46 +1,82 @@
 cv:
   name: Roger Wang
-  label: Data Science | Analytics | Statistical Modeling
-  summary: Graduate data science student with interests in statistical modeling, machine learning, and data analytics.
+  label: Global Data and Reporting Analyst
+  website: https://syrogerwang.github.io
+  summary: Data and reporting analyst with experience in SQL, business intelligence, financial reporting, logistics analytics, and predictive modeling. Currently pursuing a Master of Science in Data Science at Southern Methodist University.
 
   sections:
-    Education:
-      - institution: Your University
-        location: Your Location
-        area: Data Science
-        studyType: Master of Science
-        start_date: "2025"
-        end_date: present
-
     Experience:
-      - company: Your Company
-        position: Your Job Title
-        location: Your Location
-        start_date: "2024"
+      - company: KRONOS Worldwide, Inc.
+        position: Global Data and Reporting Analyst
+        location: Dallas, TX
+        start_date: "2024-09"
         end_date: present
         highlights:
-          - Describe your responsibilities.
-          - Describe your measurable achievements.
+          - Applied advanced SQL techniques to integrate and analyze data from multiple sources, developing analytical reports and cost trend visualizations that identified distribution cost gaps and supported logistics optimization initiatives.
+          - Applied advanced SQL (CTEs, window functions, and subqueries) to consolidate inventory data and analyze operational logs, developing stock trend and velocity reports that improved detection and tracking of damaged inventory valued at over $1M.
+          - Developed and maintained complex SQL financial reporting views, performing root-cause analysis to resolve data discrepancies and improve reporting accuracy, enabling greater cost transparency and helping the organization save millions.
+          - Leveraged SQL to automate financial data extraction and generate monthly analytical reports, performing trend analysis and anomaly detection to improve reporting accuracy and support operational decision-making.
+          - Developed machine learning models in Python (decision trees) to analyze operational patterns and perform predictive analysis on delivery delays, improving logistics planning and operational risk monitoring.
 
-    Projects:
-      - name: Ames Housing Analytics
-        date: "2026"
+      - company: Nuvem
+        position: Data Analyst
+        location: Plano, TX
+        start_date: "2023-08"
+        end_date: "2024-09"
         highlights:
-          - Developed multiple linear regression models.
-          - Conducted statistical inference and model diagnostics.
-          - Built an interactive R Shiny application.
-        url: https://github.com/syrogerwang/DS6371_Project
+          - Automated legacy reporting systems using Power BI and SQL to integrate and model data, enabling trend analysis and improved monitoring of operational performance metrics.
+          - Developed SQL reports to monitor data import anomalies and error patterns in patient records, reducing data processing errors by 10%.
+
+      - company: Ria Money Transfer
+        position: Business Intelligence Analyst
+        location: Buena Park, CA
+        start_date: "2021-12"
+        end_date: "2023-04"
+        highlights:
+          - Built a SQL stored procedure to process API call data and integrate it into SSRS reports, analyzing API request volume versus completed sales to evaluate store-level conversion rates and inform pricing strategy decisions.
+          - Developed SQL stored procedures and SSRS reports to support compliance investigations by cross-referencing customer records and image databases to identify individuals suspected of using fraudulent IDs, improving investigation efficiency by 66%.
+          - Developed T-SQL ETL pipelines to process transaction data for Homeland Security reporting, cross-referencing internal databases with target watchlists to identify and monitor cross-border money transfer activity during the Russia-Ukraine conflict.
+          - Enhanced SQL stored procedure logic used to generate blocked lists for risk control processes, improving query performance and reducing runtime and server usage by up to 90% through performance optimization and logic redesign.
+
+    Education:
+      - institution: Southern Methodist University
+        location: Dallas, TX
+        studyType: Master of Science (MS)
+        area: Data Science
+        end_date: present
+        highlights:
+          - In progress
+
+      - institution: University of California, Santa Barbara
+        location: Santa Barbara, CA
+        studyType: Bachelor of Science (BS)
+        area: Mathematics
+        end_date: "2020-06"
+        highlights:
+          - Graduated Cum Laude in June 2020.
 
     Skills:
-      - name: Programming
-        keywords: "R, Python, SQL"
+      - name: Programming and Data Analysis
+        keywords:
+          - SQL
+          - R
+          - Python
 
-      - name: Statistical Analysis
-        keywords: "Regression, Hypothesis Testing, Predictive Modeling"
+      - name: Business Intelligence and Reporting
+        keywords:
+          - Power BI
+          - SAP BOBJ
+          - SSRS
+          - IBM Cognos
+          - Data Visualization
 
-      - name: Data Visualization
-        keywords: "R Shiny, ggplot2"
+      - name: Data Integration
+        keywords:
+          - SSIS
 
-    Languages:
-      - name: Your Language
-        summary: Your Proficiency
+    Certificates:
+      - name: IBM Data Science
+        issuer: IBM
+
+      - name: Google Data Analytics
+        issuer: Google
